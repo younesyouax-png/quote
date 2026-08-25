@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body id="register">
+    <div id="saas">
+        <form action="/login" method="post" class="custom-form">
+  <h2 class="form-title">welcome back</h2>
+  <% if (error === true) { %>
+    <p style="color: red;">Wrong information</p>
+<% } %>
+  
+  <div   class="form-group">
+    <label for="name">Full Name</label>
+    <input name="username" type="text" id="name" placeholder="John Doe" required />
+  </div>
+
+  
+
+  <div class="form-group">
+    <label for="password">Password</label>
+    <input name="password" type="password" id="password" placeholder="Enter your password" required />
+  </div>
+  <p>D'ont have one <a href="/register">register</a></p>
+
+  <button type="submit" class="submit-btn">Submit</button>
+</form>
+    </div>
+    <div id="img_container">
+        
+        
+
+    </div>
+    
+</body>
+</html>

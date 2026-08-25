@@ -1,0 +1,314 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat",sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: whitesmoke;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.109);
+    height: 70px;
+    padding: 20px;
+    width: 100%;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+
+}
+nav .buttons li a:hover{
+    color: white;
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(41, 41, 41);
+    font-size: 20px;
+}
+nav ul li a:hover{
+    color: rgb(7, 99, 190);
+}
+.logo{
+    color: rgb(7, 99, 190);
+    font-size: 40px;
+    text-decoration: solid;
+    text-decoration: none;
+}
+.buttons li {
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    background: rgb(7, 99, 190);
+    padding: 10px;
+    color:white;
+    border: 3px solid white;
+    transition: all 0.5s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.213);
+}
+.buttons li a {
+    color: white;
+}
+.buttons li a :hover{
+    color: white;
+}
+.buttons li:hover{
+    transform:scale(0.9);
+    
+}
+#login{
+    background:white;
+    color:rgb(7, 99, 190) ;
+    border: solid 2px rgb(7, 99, 190);
+}
+#login a{
+    color: rgb(7, 99, 190);
+}
+.Home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+}
+.Home h1{
+    font-size: 100px;
+    color: rgb(7, 99, 190);
+}
+.Home button{
+     margin: 10px;
+    border: none;
+    border-radius: 20px;
+    background: rgb(7, 99, 190);
+    padding: 10px;
+    color:white;
+
+}
+.Home img{
+    
+    height: 25%;
+    width: 30%;
+    position: relative;
+    left: 35%;
+}
+#register{
+    min-height: 100vh;
+    background: rgb(234, 234, 234);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+#img_container{
+    height: 100vh;
+    background: #333333;
+    width: 40%;
+    background-image: url("/images/810077.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+#saas{
+    width: 60%;
+    margin: 0;
+    height: 100%;
+
+}
+
+#saas form{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+/* Container styling */
+/* Container styling - Expanded size */
+.custom-form {
+  max-width: 580px;
+  margin: 3rem auto;
+  padding: 3.5rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  
+}
+
+.form-title {
+  margin-top: 0;
+  margin-bottom: 2rem;
+  color: rgb(7, 99, 190);
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+
+.form-group label {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 0.65rem;
+}
+
+/* Input Fields - Scaled up */
+.form-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem 1.25rem;
+  font-size: 1.1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #333333;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-group input::placeholder {
+  color: #aaa;
+}
+
+/* Input Hover & Focus Animations */
+.form-group input:hover {
+  border-color: rgba(7, 99, 190, 0.5);
+}
+
+.form-group input:focus {
+  border-color: rgb(7, 99, 190);
+  box-shadow: 0 0 0 5px rgba(7, 99, 190, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Submit Button - Scaled up */
+.submit-btn {
+  width: 100%;
+  padding: 1.15rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: rgb(7, 99, 190);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 6px 16px rgba(7, 99, 190, 0.25);
+}
+
+/* Submit Button Hover & Active Animations */
+.submit-btn:hover {
+  background-color: rgb(5, 80, 155);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(7, 99, 190, 0.35);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(7, 99, 190, 0.2);
+}
+#create{
+     margin: 10px;
+    border: none;
+    border-radius: 20px;
+    background: rgb(7, 99, 190);
+    padding: 10px;
+    color:white;
+    border: 1px solid white;
+    transition: all 0.5s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.213);
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 20px;
+    width: 10vw;
+    text-align: center;
+}
+#create_body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    background: rgb(226, 225, 225);
+}
+#create_body div{
+    padding: 20px;
+}
+
+#create_body div form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    background: #f5f5f5;
+    width: 500px;
+    height: 600px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+#create_body div form label{
+   font-size: 1.05rem;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 0.65rem;
+}
+#create_body div form h1{
+    margin-top: 10px;
+  margin-bottom: 2rem;
+  color: rgb(7, 99, 190);
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+}
+#create_body div form textarea{
+    width: 100%;
+  box-sizing: border-box;
+  padding: 1rem 1.25rem;
+  font-size: 1.1rem;
+  border: 2px solid rgb(7, 99, 190);
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #333333;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+}
+#create_body div form input{
+    width: 100%;
+  padding: 1.15rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: rgb(7, 99, 190);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 6px 16px rgba(7, 99, 190, 0.25);
+}
